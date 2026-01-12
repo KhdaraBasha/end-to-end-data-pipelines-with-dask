@@ -1,0 +1,8 @@
+dask   
+pandas            
+numpy              
+sqlalchemy            
+PyMySQL        
+luigi            
+python-dotenv
+setuptools
